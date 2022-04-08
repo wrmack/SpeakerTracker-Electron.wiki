@@ -66,4 +66,4 @@ Source code: [https://github.com/wrmack/SpeakerTracker](https://github.com/wrmac
 Developer: [Warwick McNaughton](https://wrmack.github.io), [warwick.mcnaughton@gmail.com](warwick.mcnaughton@gmail.com)
 
 # Privacy statement
-The app does not use personal information for any purpose other than the purpose of tracking speakers at meetings and keeping a record of this.  The personal information used for tracking speakers comprises members' names and speaking times.  This information is normally part of the record of a formal meeting.
+The app does not use personal information for any purpose other than the purpose of tracking speakers at meetings and keeping a record of this.  The personal information used for tracking speakers comprises members' names and speaking times.  This information is normally part of the record of a formal meeting.  The record of a political meeting is normally public.
