@@ -61,7 +61,7 @@ Select an entity and add meeting groups.  For each meeting group assign members 
 You can also edit existing meeting groups.
 
 # App info
-Source code: [https://github.com/wrmack/SpeakerTracker](https://github.com/wrmack/SpeakerTracker-Electron)
+Source code: [https://github.com/wrmack/SpeakerTracker-Electron](https://github.com/wrmack/SpeakerTracker-Electron)
 
 Developer: [Warwick McNaughton](https://wrmack.github.io), [warwick.mcnaughton@gmail.com](warwick.mcnaughton@gmail.com)
 
